@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "749415155330",
+    "project_id": "luva-fashion-store",
+    "storage_bucket": "luva-fashion-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:749415155330:android:447167a1a17ccdec34169b",
+        "android_client_info": {
+          "package_name": "com.example.luva_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaN5E7GVoos4QbcQ2BH_hyn6ERHC6kPV8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
